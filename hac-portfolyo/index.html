@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Sayfa | Kişisel Portfolyo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Portfolyo</a>
+      <nav aria-label="Ana Gezinme">
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="hero-grid">
+      <article class="card">
+        <span class="badge">Hac &amp; Kabe Temalı Portfolyo</span>
+        <h1>Modern Web Geliştirme &amp; Özgün Tasarım</h1>
+        <p>
+          Saf HTML5, harici CSS3 ve Vanilla JavaScript ile hazırlanmış çok sayfalı
+          portfolyo projesine hoş geldiniz. Sağdaki mini zikirmatik ile günlük
+          zikirlerinizi hedef bazlı takip edebilirsiniz.
+        </p>
+        <div class="actions">
+          <a class="btn" href="projects.html">Projelerimi İncele</a>
+          <a class="btn btn-outline" href="contact.html">İletişime Geç</a>
+        </div>
+      </article>
+
+      <aside class="card dhikr-card" aria-label="Mini Zikirmatik">
+        <h2>Mini Zikirmatik</h2>
+        <div class="dhikr-presets">
+          <button class="preset-btn active" type="button" data-phrase="Sübhanallah" data-target="33">Sübhanallah</button>
+          <button class="preset-btn" type="button" data-phrase="Elhamdülillah" data-target="33">Elhamdülillah</button>
+          <button class="preset-btn" type="button" data-phrase="Allahu Ekber" data-target="33">Allahu Ekber</button>
+        </div>
+        <div class="dhikr-screen">
+          <div id="dhikrPhrase" class="dhikr-phrase">Sübhanallah</div>
+          <div id="dhikrCount" class="dhikr-count">0</div>
+          <div id="dhikrTarget" class="dhikr-target">Hedef: 33</div>
+        </div>
+        <div class="dhikr-controls">
+          <button id="dhikrInc" class="btn" type="button">+1 Zikir</button>
+          <button id="dhikrDec" class="btn btn-outline" type="button">-1</button>
+          <button id="dhikrReset" class="btn btn-outline" type="button">Sıfırla</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      &copy; <span id="year"></span> Kişisel Portfolyo — Tüm hakları saklıdır.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

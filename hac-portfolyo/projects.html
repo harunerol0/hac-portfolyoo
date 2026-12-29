@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projelerim | Kişisel Portfolyo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Portfolyo</a>
+      <nav aria-label="Ana Gezinme">
+        <ul class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a class="active" href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="card">
+      <span class="badge">Portfolyo Çalışmaları</span>
+      <h1>Projelerim</h1>
+      <p>Kartların üzerine geldiğinde hover animasyonları çalışan örnek projeler:</p>
+
+      <div class="grid-3">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=800&q=80" alt="Hac Rehberi Web Uygulaması" />
+          <div class="project-body">
+            <h2>Hac &amp; Umre Rehberi</h2>
+            <p>Adım adım ibadet kontrol listeleri ve sade mobil görünüm sunan bilgi portalı.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?auto=format&fit=crop&w=800&q=80" alt="Dijital Zikirmatik Arayüzü" />
+          <div class="project-body">
+            <h2>Dijital Zikirmatik</h2>
+            <p>localStorage destekli sayaç, hedef seçimi ve sıfırlama özellikli mini araç.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80" alt="Kişisel Portfolyo Sistemi" />
+          <div class="project-body">
+            <h2>Çok Sayfalı Portfolyo</h2>
+            <p>Harici CSS/JS ve form doğrulaması içeren dört sayfalık kişisel vitrin.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      &copy; <span id="year"></span> Kişisel Portfolyo — Tüm hakları saklıdır.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
